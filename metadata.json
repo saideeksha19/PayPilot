@@ -1,0 +1,6 @@
+{
+  "name": "PayPilot",
+  "description": "Autonomous purchasing platform empowering organizations to delegate spending to AI agents with strict financial controls, risk guardrails, and human approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
