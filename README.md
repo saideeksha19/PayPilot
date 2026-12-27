@@ -5,6 +5,27 @@ requests with a deterministic policy engine, routes high-risk requests to human
 approvers, settles approved payments through PayPal Sandbox, reconciles webhooks, and
 maintains a tamper-evident audit ledger.
 
+## Project Demo and Screenshots
+
+**Project demonstration:** [Watch PayPilot on YouTube](https://youtu.be/OHgfLMd0GMg)
+
+<table>
+<tr>
+<td><img src="docs/screenshots/01-paypilot-capture.png" width="260" alt="PayPilot screenshot 1"></td>
+<td><img src="docs/screenshots/02-paypilot-capture.png" width="260" alt="PayPilot screenshot 2"></td>
+<td><img src="docs/screenshots/03-paypilot-capture.png" width="260" alt="PayPilot screenshot 3"></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/04-paypilot-capture.png" width="260" alt="PayPilot screenshot 4"></td>
+<td><img src="docs/screenshots/05-paypilot-capture.png" width="260" alt="PayPilot screenshot 5"></td>
+<td><img src="docs/screenshots/06-paypilot-capture.png" width="260" alt="PayPilot screenshot 6"></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/07-paypilot-capture.png" width="260" alt="PayPilot screenshot 7"></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 ## Run Locally
 
 **Prerequisites:** Node.js 22+ (uses the built-in `node:sqlite` module).
